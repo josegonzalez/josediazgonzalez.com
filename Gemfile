@@ -7,7 +7,7 @@ group :development do
   gem "multi_json",              "~> 1.21.2"
   gem "nokogiri",                "~> 1.19.7"
   gem "rb-fsevent",              "~> 0.11.2"
-  gem "tilt",                    "~> 2.9.0"
+  gem "tilt",                    "~> 2.10.0"
 end
 
 group :test do
