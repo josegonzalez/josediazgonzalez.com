@@ -5,7 +5,7 @@ group :development do
   gem "jekyll",                  "~> 4.4.1"
   gem "jekyll-sass-converter",   "~> 3.1.0"
   gem "multi_json",              "~> 1.21.2"
-  gem "nokogiri",                "~> 1.19.7"
+  gem "nokogiri",                "~> 1.19.8"
   gem "rb-fsevent",              "~> 0.11.2"
   gem "tilt",                    "~> 2.10.0"
 end
